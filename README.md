@@ -1,5 +1,5 @@
 # Hope Dies Last — Mohamed Barakat
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25561829.svg)](https://doi.org/10.5281/zenodo.25561829)
 ### A True Story of Truth, Justice and a Daughter's Memory
 
 **Pilot. Father. Prisoner. Man.**
