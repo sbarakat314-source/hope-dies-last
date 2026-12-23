@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you reference this publication, please cite it using the following metadata."
+title: "Hope Dies Last"
+type: dataset
+authors:
+  - family-names: "Barakat"
+    given-names: "Mohamed"
+version: "First Edition"
+date-released: 2026-12-23
+url: "https://hopedieslast.kz/"
+repository-code: "https://github.com/sbarakat314-source/hope-dies-last"
+abstract: "Official digital archive of Hope Dies Last, the autobiographical memoir of Mohamed Barakat, a British airline captain detained in Kazakhstan since 24 October 2019. Available free of charge in English and Russian."
+keywords:
+  - Hope Dies Last
+  - Mohamed Barakat
+  - Kazakhstan
+  - Human rights
+  - Criminal justice
+  - Fair trial rights
+  - Wrongful conviction claims
+  - Autobiography
+  - Memoir
+  - Digital preservation
+preferred-citation:
+  type: book
+  title: "Hope Dies Last: A True Story of Truth, Justice and a Daughter's Memory"
+  authors:
+    - family-names: "Barakat"
+      given-names: "Mohamed"
+  year: 2026
+  edition: "First Edition"
+  url: "https://hopedieslast.kz/"
